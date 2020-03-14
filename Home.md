@@ -84,6 +84,10 @@ username=
 
 cookie expired
 
+### 400
+
+username is invalid
+
 ### 200
 
 {
